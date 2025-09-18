@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Fragmentation Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Memory Fragmentation Simulator</h1>
+  
+  <div class="controls">
+    <input type="text" id="processName" placeholder="Process Name" />
+    <input type="number" id="processSize" placeholder="Size (blocks)" />
+    <button onclick="addProcess()">Add Process</button>
+    <button onclick="compactMemory()">Compact Memory</button>
+    <button onclick="removeProcess()">Remove Process</button>
+  </div>
+
+  <div class="memory-container" id="memoryContainer"></div>
+  <div class="stats">
+    <h3>Fragmentation Stats</h3>
+    <p id="totalFree">Total Free Memory: 0 blocks</p>
+    <p id="fragmentCount">Number of Fragments: 0</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+<select id="allocationStrategy">
+    <option value="first">First Fit</option>
+    <option value="best">Best Fit</option>
+    <option value="worst">Worst Fit</option>
+  </select>
+  

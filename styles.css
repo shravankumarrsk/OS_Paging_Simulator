@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .controls {
+    margin-bottom: 20px;
+  }
+  
+  .memory-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 600px;
+    margin: 0 auto;
+    border: 2px solid #333;
+  }
+  
+  .memory-block {
+    width: 20px;
+    height: 20px;
+    margin: 1px;
+    background-color: #ddd;
+    border: 1px solid #999;
+  }
+  
+  .allocated {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .free {
+    background-color: white;
+  }
+  
+  .block-label {
+    font-size: 10px;
+    text-align: center;
+  }
+  

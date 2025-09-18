@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paging Simulation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Paging Memory Simulator</h1>
+
+  <div class="controls">
+    <input type="text" id="processName" placeholder="Process Name" />
+    <input type="number" id="processSize" placeholder="Size (KB)" />
+    <button onclick="addProcess()">Add Process</button>
+    <button onclick="removeProcess()">Remove Process</button>
+  </div>
+
+  <h3>Physical Memory (Frames)</h3>
+  <div class="memory-container" id="memoryContainer"></div>
+  <h3>Memory Stats</h3>
+<div class="stats">
+  <p id="freeFrames">Free Frames: 0</p>
+  <p id="usedFrames">Used Frames: 0</p>
+</div>
+
+
+  <h3>Page Tables</h3>
+  <div id="pageTables"></div>
+
+  <script src="paging.js"></script>
+</body>
+</html>
