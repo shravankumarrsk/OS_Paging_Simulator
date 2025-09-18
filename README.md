@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Paging Simulator
 
 This project simulates paging in operating systems. It includes:
@@ -36,3 +37,6 @@ paging-simulator/
 Shravankumar
 
 
+=======
+# OS_Paging_Simulator
+>>>>>>> c8e77ef3ce4084dd29fd79917e494d5e46d65fa8
